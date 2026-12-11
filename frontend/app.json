@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "My Todo App",
+    "slug": "my-todo-app",
+    "scheme": "mytodoapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.todoapp.mobile"
+    }
+  }
+}
